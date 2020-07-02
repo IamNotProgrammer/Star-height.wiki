@@ -24,4 +24,28 @@ It's very important to move it to this position otherwise program won't work. No
 You can enjoy program by running
 
     $ star-height
-    
+
+***
+There's other method by compiling it yourself. First make sure you have installed qmake and git. On Ubuntu or Linux Mint run
+
+    $ sudo apt-get install qt5-default
+    $ sudo apt-get install git
+
+On Manjaro or Arch use pacman
+
+   $ sudo pacman -S qt5-base
+   $ sudo pacman -S git
+
+On Gentoo you don't need instructions
+
+Then download code files and run installing script
+
+   $ git clone https://github.com/IamNotProgrammer/Star-height.git
+   $ cd ./Star-height/
+   $ ./star_install.sh 
+
+Installation script should automatically build and install program. After script is done that's everything you needed to do, you can check out program now.
+
+### Why even compile program yourself?
+
+There might be situation where your processor have different architecture and (maybe) it won't work properly at all.
