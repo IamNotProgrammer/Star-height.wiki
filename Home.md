@@ -56,9 +56,11 @@ The first thing you see is that window is divided to 2 parts. On the left are op
 
 
 The left panel have 3 tab categories: Time and position, Objects and Refraction. Under that there's sub window called "Local time and date" where you can change time and time zone.
+
 ![](https://raw.githubusercontent.com/IamNotProgrammer/Star-height/master/screenshots/tabs.png)
 
 Under that we have Country and City, it's easier to set your position that way and it will automatically fill necessary information or by hand you can set longitude, latitude and altitude.
+
 ![](https://raw.githubusercontent.com/IamNotProgrammer/Star-height/master/screenshots/pos.png)
 
 
