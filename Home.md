@@ -49,3 +49,13 @@ Installation script should automatically build and install program. After script
 ### Why even compile program yourself?
 
 There might be situation where your processor have different architecture and (maybe) it won't work properly at all.
+
+## How to use it
+
+The first thing you see is that window is divided to 2 parts. On the left are options and settings and on the right there is information about object.
+
+
+The left panel have 3 tab categories: Time and position, Objects and Refraction. Under that there's sub window called "Local time and date" where you can change time and time zone.
+
+
+Under that we have Country and City, it's easier to set your position that way and it will automatically fill necessary information or by hand you can set longitude, latitude and altitude. You can save specific position in top left corner choosing Options -> Add observatory. 
